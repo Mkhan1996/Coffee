@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modern Coffee — Crafted Daily</title>
+  <meta name="description" content="Image-led coffee brand site with smooth scroll, subtle parallax, and horizontal storytelling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Swap fonts if you like -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Animation libs -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.11/dist/lenis.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Top promo/badge bar -->
+  <div class="promo" role="region" aria-label="Free shipping notice">
+    <p>Free UK delivery on orders over £40 • Subscribe & save 10%</p>
+  </div>
+
+  <!-- Sticky Header / Nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Modern Coffee</a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#shop">Shop</a>
+        <a href="#stories">Stories</a>
+        <a href="#locations">Locations</a>
+        <a href="#subscribe" class="btn btn--ghost">Subscribe</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Open Menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: image-led with soft parallax -->
+    <section class="hero" data-parallax>
+      <picture>
+        <!-- Replace with your own hero assets -->
+        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1600&auto=format&fit=crop" alt="Pouring coffee" />
+      </picture>
+      <div class="hero-overlay">
+        <h1 class="display">Modern Coffee.</h1>
+        <p class="lead">Globally sourced. Locally crafted.</p>
+        <div class="hero-ctas">
+          <a href="#shop" class="btn">Shop Beans</a>
+          <a href="#visit" class="btn btn--ghost">Visit Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand strip / micro trust -->
+    <section class="strip">
+      <div class="container strip-inner">
+        <span>Single-origin</span>
+        <span>Small batch</span>
+        <span>Seasonal roasts</span>
+        <span>Subscriptions</span>
+      </div>
+    </section>
+
+    <!-- Horizontal storytelling (profiles) -->
+    <section class="horiz" id="stories" aria-label="Coffee profiles">
+      <div class="horiz-pin">
+        <div class="horiz-track">
+          <!-- Repeat cards as needed; use your own images/content -->
+          <article class="profile-card">
+            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?q=80&w=1200&auto=format&fit=crop" alt="Light roast beans">
+            <div class="profile-copy">
+              <h3>Filter No. 1</h3>
+              <p>Citrus, florals, bright acidity. Washed process.</p>
+            </div>
+          </article>
+          <article class="profile-card">
+            <img src="CARAMEL.png" alt="Pour-over">
+            <div class="profile-copy">
+              <h3>Filter No. 2</h3>
+              <p>Stone fruit, caramel, medium body. Honey process.</p>
+            </div>
+          </article>
+          <article class="profile-card">
+            <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?q=80&w=1200&auto=format&fit=crop" alt="Espresso">
+            <div class="profile-copy">
+              <h3>Espresso House Blend</h3>
+              <p>Chocolate, almond, brown sugar. Syrupy body.</p>
+            </div>
+          </article>
+          <article class="profile-card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Latte art">
+            <div class="profile-copy">
+              <h3>Decaf Andes</h3>
+              <p>Sugarcane EA decaf. Cocoa and raisin sweetness.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product grid -->
+    <section class="products" id="shop" aria-label="Shop coffee">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2>Shop Beans</h2>
+          <p>Freshly roasted, shipped the same week.</p>
+        </header>
+        <div class="grid">
+          <!-- Product card -->
+          <article class="card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?q=80&w=800&auto=format&fit=crop" alt="Bag of coffee">
+            <h3>House Blend</h3>
+            <p>Caramel • Chocolate • Almond</p>
+            <div class="price">£12.00</div>
+            <button class="btn add">Add to cart</button>
+          </article>
+
+          <article class="card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop" alt="Filter coffee">
+            <h3>Filter No. 1</h3>
+            <p>Bergamot • Lemon • Jasmine</p>
+            <div class="price">£13.50</div>
+            <button class="btn add">Add to cart</button>
+          </article>
+
+          <article class="card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=800&auto=format&fit=crop" alt="Espresso">
+            <h3>Single Origin Espresso</h3>
+            <p>Berry • Cocoa • Toffee</p>
+            <div class="price">£14.00</div>
+            <button class="btn add">Add to cart</button>
+          </article>
+
+          <article class="card" data-reveal>
+            <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?q=80&w=800&auto=format&fit=crop" alt="Decaf">
+            <h3>Decaf Andes</h3>
+            <p>Cocoa • Raisin • Brown sugar</p>
+            <div class="price">£12.50</div>
+            <button class="btn add">Add to cart</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story / parallax banner -->
+    <section class="banner" data-parallax>
+      <img src="ROASTED.png" alt="Roastery" />
+      <div class="banner-copy">
+        <h2>Roasted in small batches.</h2>
+        <p>Quality in every step, from cupping to packing.</p>
+      </div>
+    </section>
+
+    <!-- Locations teaser -->
+    <section class="locations" id="locations">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <h2>Locations</h2>
+          <p>No two houses the same.</p>
+        </header>
+        <div class="loc-grid">
+          <article class="loc" data-reveal>
+            <h3>Covent Garden</h3>
+            <p>28–29 Southampton St, London WC2E 7JA</p>
+          </article>
+          <article class="loc" data-reveal>
+            <h3>Seven Dials</h3>
+            <p>7 Upper St Martin’s Ln, London WC2H 9DL</p>
+          </article>
+          <article class="loc" data-reveal>
+            <h3>Tower Bridge</h3>
+            <p>Cardamom Building, London SE1</p>
+          </article>
+          <article class="loc" data-reveal>
+            <h3>Fitzrovia</h3>
+            <p>56 Wells St, London W1T 3PT</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subscribe -->
+    <section class="subscribe" id="subscribe">
+      <div class="container">
+        <h2>Perk up your inbox.</h2>
+        <p>Join and enjoy 10% off your first order.</p>
+        <form class="sub-form" action="#" method="post">
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" type="email" placeholder="Enter your email address" required>
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="f-col">
+        <h4>Shop</h4>
+        <a href="#shop">Beans</a>
+        <a href="#shop">Equipment</a>
+        <a href="#shop">Gifts</a>
+      </div>
+      <div class="f-col">
+        <h4>Company</h4>
+        <a href="#stories">Stories</a>
+        <a href="#visit">Visit</a>
+        <a href="#subscribe">Newsletter</a>
+      </div>
+      <div class="f-col">
+        <h4>Follow</h4>
+        <a href="#" rel="noopener">Instagram</a>
+        <a href="#" rel="noopener">TikTok</a>
+      </div>
+      <div class="f-col">
+        <h4>Modern Coffee</h4>
+        <p>© <span id="year"></span> Modern Coffee Ltd.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
